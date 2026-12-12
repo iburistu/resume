@@ -3,49 +3,50 @@ contact:
   location: Bangor, ME
   email: zack@linkletter.dev
   website: https://linkletter.dev
+  linkedin: https://www.linkedin.com/in/zachary-linkletter/
   # phone: optional. Never in the public file
 
 work:
   - employer: GE Vernova
-    note: spun off from General Electric, April 2, 2024
+    note: spun off from GE, 2024
     roles:
-      - title: Senior Manager – Program Management (M&A / BD IT Project Manager)
+      - title: Senior Manager, IT Program Management (M&A / Business Development)
         start: June 2026
         end: Present
         highlights:
-          - Lead IT integration, cutover, and Day 1 delivery for two concurrent Gas Power capacity expansion programs, spanning infrastructure and business application readiness, managing a $5.5M IT budget and reporting status weekly to senior leadership and monthly to the CIO
-          - Stand up a new generator value stream site within an existing facility for 300+ employees by driving ERP, MES, and other business-critical application readiness and cross-functional execution through go-live
-          - Deliver IT hardware build-out and legacy-site cutover for the relocation of repair operations into a net-new 150k sqft facility scaling to 400+ employees by 2030
-          # - Assess target IT environments and integration scope during M&A diligence to inform deal planning
+          - Lead IT integration, cutover, and Day 1 execution for two concurrent Gas Power capacity expansion programs, managing a $5.5M IT budget across infrastructure and business applications
+          - Report program status weekly to senior leadership and monthly to the CIO
+          - Stand up a 300+ employee generator value stream site within an existing facility, leading ERP/MES readiness to go-live
+          - Drive IT hardware build-out and legacy-site cutover to move repair operations into a new 150,000 sq ft facility scaling to 400+ employees by 2030
       - title: Staff Technical Project Manager (Site IT Leader)
         start: April 2025
         end: June 2026
         highlights:
-          - Led IT for a 350+ employee manufacturing facility, responsible for network, server, and site systems uptime, and the technical link between IT HQ and plant operations; lead day-to-day help desk and application support through three contractors
-          - Delivered a site-wide network refresh (129 wireless access points, 29 access switches, WAN upgrade), scoped around the risk of aging infrastructure, scheduled around production, and sized for 2027–2029 gas turbine demand growth
-          - Migrated production systems from Windows Server 2008 to 2025 and re-addressed legacy PBX and HVAC networks, eliminating critical infrastructure risk with zero production impact
+          - "Led IT for a 350+ employee manufacturing facility: network, server, and site systems uptime, and the technical link between IT HQ and plant operations; led day-to-day help desk and application support through three contractors"
+          - Delivered a site-wide network refresh (129 wireless access points, 29 access switches, WAN upgrade), prioritized by end-of-life risk, scheduled around production, and sized for 2027–2029 gas turbine demand growth
+          - Migrated site production servers from Windows Server 2008 to 2025 and re-addressed legacy PBX and HVAC networks, retiring unsupported systems with zero production downtime
       - title: Senior Technical Product Manager
         start: July 2022
         end: April 2025
         highlights:
-          - Established OT-to-IT network data pipeline across distributed manufacturing sites to AWS infrastructure using AWS Greengrass and local IoT deployments
-          - Owned digital Andon platform (LPM) across GE Vernova factory floors; managed scope, stakeholder alignment, and platform delivery
-          - Partnered with site operations teams using Lean principles to identify shop floor digitization opportunities and deliver Operational Technology (OT) products that reduced cost of poor quality and improved on-time delivery
+          - Built an OT-to-AWS data pipeline across 3 globally distributed manufacturing sites using AWS IoT Greengrass
+          - Owned the digital Andon platform across 5 GE Vernova factories, managing scope, stakeholder alignment, and releases
+          - Partnered with site operations using Lean principles to find shop-floor digitization opportunities, shipping Operational Technology (OT) products that reduced cost of poor quality and improved on-time delivery
   - employer: General Electric Gas Power
     roles:
       - title: Digital Technology Leadership Program
-        subtitle: 2 Year Rotational Program – 6 Month Rotations
+        subtitle: 2-Year Rotational Program – 6 Month Rotations
         start: July 2020
         end: July 2022
         highlights:
           - label: Technical Project Manager
-            text: Authored Ansible automation for application lifecycle management of the LPM Andon platform and led factory rollout at Bangor; coordinated cross-functional teams and drove change management to support adoption across cloud-native, OT, and IoT stacks
-          - label: Aero DT Analyst – Managed Care
-            text: Managed ERP automation rollout across Aero Alliance JV systems; migrated 200+ commercial documents to Seismic for 300+ users supporting $1.2B+ Aeroderivatives growth, coordinating across JV partners and DT HQ stakeholders
+            text: Wrote Ansible automation for lifecycle management of the digital Andon platform and led its factory rollout at Bangor, coordinating IT, OT, and operations teams and driving shop-floor adoption
+          - label: Aeroderivatives Digital Technology Analyst
+            text: Rolled out automated ERP document generation across Aero Alliance joint-venture systems; migrated 200+ commercial documents to Seismic for 300+ users in a $1.2B+ Aeroderivatives business, coordinating JV partners and Digital Technology HQ stakeholders
           - label: Digital Engineer
-            text: Designed scalable FreeRTOS IoT microcontroller standard for machine telemetry ingestion into AWS Lookout for Equipment, Timestream, and Vimana; automated condition-based maintenance workorder generation via Vimana/Maximo, saving $800k+ annually
+            text: Created a standard FreeRTOS microcontroller design for machine telemetry into AWS and Vimana; automated condition-based maintenance work orders in Maximo, saving $800k+ annually
           - label: Data Analyst
-            text: Built SQL and Tableau dashboards on installed base and Salesforce data to drive competitive intelligence, improving GE Gas Power order win rates
+            text: Built SQL and Tableau dashboards on installed base and Salesforce data to support competitive intelligence for GE Gas Power order pursuits
 
 education:
   - school: University of Maine
@@ -58,8 +59,8 @@ education:
 
 skills:
   - label: Program Management
-    text: IT integration, ERP (SAP) and MES readiness, cutover and Day 1 delivery, M&A diligence, risk and dependency management, cross-functional stakeholder leadership
+    text: IT integration, ERP (SAP) and MES readiness, cutover and Day 1 execution, risk and dependency management, cross-functional stakeholder leadership
   - label: Infrastructure / Automation
     text: Networking, AWS, Ansible, Terraform, Linux, Python, SQL
-  - label: AWS Certifications (lapsed, [2020 – 2022])
+  - label: AWS Certifications (2020–2022, lapsed)
     text: Cloud Practitioner, Developer, SysOps Administrator, Solutions Architect
