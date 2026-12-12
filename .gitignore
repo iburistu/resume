@@ -1,2 +1,4 @@
 resume.*
-!resume.tex
+!resume.typ
+!resume.yaml
+applications/
