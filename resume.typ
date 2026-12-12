@@ -1,4 +1,5 @@
 #let data = yaml(sys.inputs.at("data", default: "resume.yaml"))
+#set document(title: "Linkletter_Resume", author: "Zachary Linkletter")
 
 #set page(paper: "us-letter", margin: 0.5in, numbering: none)
 #set text(size: 10.5pt)
@@ -18,11 +19,9 @@
 // v(1fr) spacers share the page's leftover height so the page always fills
 #let role(r) = {
   v(0.8em)
-  grid(
-    columns: (1fr, auto),
-    [*#r.title*#if "subtitle" in r [ \ #emph(r.subtitle)]],
-    text(size: 0.9em, style: "italic")[#r.start -- #r.end],
-  )
+  // h(1fr) instead of a grid keeps title before date in the PDF text order (ATS parsing)
+  [*#r.title* #h(1fr) #text(size: 0.9em, style: "italic")[#r.start -- #r.end]]
+  if "subtitle" in r [ \ #emph(r.subtitle)]
   v(0.1em)
   list(..r.highlights.map(highlight))
 }
@@ -37,13 +36,8 @@
 
 #let education(ed) = {
   let rt = (ed.location, "Graduated " + ed.graduated, "GPA: " + ed.gpa)
-  grid(
-    columns: (1fr, auto),
-    row-gutter: 0.4em,
-    align: (x, _) => if x == 1 { right } else { left },
-    text(size: 1.2em, weight: "bold", ed.school), rt.at(0),
-    ..ed.degrees.enumerate().map(((i, d)) => (emph(d), rt.at(i + 1))).flatten(),
-  )
+  block[#text(size: 1.2em, weight: "bold", ed.school) #h(1fr) #rt.at(0)]
+  for (i, d) in ed.degrees.enumerate() { block(above: 0.4em)[#emph(d) #h(1fr) #rt.at(i + 1)] }
 }
 
 #let c = data.contact
