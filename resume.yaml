@@ -8,7 +8,6 @@ contact:
 
 work:
   - employer: GE Vernova
-    note: spun off from GE, 2024
     roles:
       - title: Senior Manager, IT Program Management (M&A / Business Development)
         start: June 2026
@@ -23,7 +22,7 @@ work:
         end: June 2026
         highlights:
           - "Led IT for a 350+ employee manufacturing facility: network, server, and site systems uptime, and the technical link between IT HQ and plant operations; led day-to-day help desk and application support through three contractors"
-          - Delivered a site-wide network refresh (129 wireless access points, 29 access switches, WAN upgrade), prioritized by end-of-life risk, scheduled around production, and sized for 2027–2029 gas turbine demand growth
+          - Delivered a site-wide network refresh (129 wireless access points, 29 access switches, and a WAN upgrade), prioritized by end-of-life risk, scheduled around production, and sized for 2027–2029 gas turbine demand growth
           - Migrated site production servers from Windows Server 2008 to 2025 and re-addressed legacy PBX and HVAC networks, retiring unsupported systems with zero production downtime
       - title: Senior Technical Product Manager
         start: July 2022
@@ -59,7 +58,7 @@ education:
 
 skills:
   - label: Program Management
-    text: IT integration, ERP (SAP) and MES readiness, cutover and Day 1 execution, risk and dependency management, cross-functional stakeholder leadership
+    text: IT integration, budget management, ERP (SAP) and MES readiness, cutover and Day 1 execution, risk and dependency management, cross-functional stakeholder leadership
   - label: Infrastructure / Automation
     text: Networking, AWS, Ansible, Terraform, Linux, Python, SQL
   - label: AWS Certifications (2020–2022, lapsed)
