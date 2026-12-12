@@ -1,15 +1,15 @@
 name: Zachary Linkletter
 contact:
   location: Bangor, ME
-  email: zack@linkletter.dev
+  email: jobs@linkletter.dev
   website: https://linkletter.dev
   linkedin: https://www.linkedin.com/in/zachary-linkletter/
-  # phone: optional. Never in the public file
+  # phone: 
 
 work:
   - employer: GE Vernova
     roles:
-      - title: Senior Manager, IT Program Management (M&A / Business Development)
+      - title: Senior Manager, Program Management (M&A / Business Development)
         start: June 2026
         end: Present
         highlights:
@@ -31,8 +31,6 @@ work:
           - Built an OT-to-AWS data pipeline across 3 globally distributed manufacturing sites using AWS IoT Greengrass
           - Owned the digital Andon platform across 5 GE Vernova factories, managing scope, stakeholder alignment, and releases
           - Partnered with site operations using Lean principles to find shop-floor digitization opportunities, shipping Operational Technology (OT) products that reduced cost of poor quality and improved on-time delivery
-  - employer: General Electric Gas Power
-    roles:
       - title: Digital Technology Leadership Program
         subtitle: 2-Year Rotational Program – 6 Month Rotations
         start: July 2020
